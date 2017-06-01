@@ -15,7 +15,7 @@ Round trip within same datacenter | `500,000 ns` | `500 us`
 SSD: Read 1 MB sequentially | `1,000,000 ns` | `1,000 us` | `1 ms`: ~ 1GB / sec SSD, 4X memory
 HDD: Disk seek | `10,000,000 ns` | `10,00 us` | `10 ms`: 20x datacenter roundtrip
 HDD: Read 1 MB sequentially | `20,000,000 ns` | `20,000 us` | `20 ms`: 20x SSD, 80x memory
-Send packet CA -> Netherlands -> CA | `150,000,000 ns` | `150,00 us` | `150 ms`
+Send packet: CA / Netherlands / CA | `150,000,000 ns` | `150,00 us` | `150 ms`
 
 ## Legend
 Duration | Duration | Duration | Duration

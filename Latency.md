@@ -20,11 +20,12 @@ Send packet: CA / Netherlands / CA | `150,000,000 ns` | `150,00 us` | `150 ms`
 ## Legend
 Notation | Unit | Magnitude | Quantity
 ------------: | -------------: | -------------: | -------------:
-`1 ns` | Nanosecond | `10^-9 seconds`
+`1 ns` | Nanosecond | `10^-9 seconds` | `1 ns`
 `1 us` | Microsecond | `10^-6 seconds` | `1,000 ns`
 `1 ms` | Millisecond | `10^-3 seconds` | `1,000 us`
 `1 s` | Second | `10^0 seconds` | `1,000 ms`
 
 ## References
-* [Jeff Dean](http://research.google.com/people/jeff/)
+* [Brendan Gregg: "Systems Performance: Enterprise and the Cloud"](https://www.safaribooksonline.com/library/view/systems-performance-enterprise/9780133390124/)
 * [Latency Numbers Every Programmer Should Know By Year](https://people.eecs.berkeley.edu/~rcs/research/interactive_latency.html)
+* [Jeff Dean](http://research.google.com/people/jeff/)

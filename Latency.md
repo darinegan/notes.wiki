@@ -24,6 +24,5 @@ HDD: Read 1 MB sequentially | `20 ms` | 20x SSD, 80x memory
 Send packet: CA / Netherlands / CA | `150 ms`
 
 ## References
-* [Brendan Gregg: "Systems Performance: Enterprise and the Cloud"](https://www.safaribooksonline.com/library/view/systems-performance-enterprise/9780133390124/)
 * [Latency Numbers Every Programmer Should Know By Year](https://people.eecs.berkeley.edu/~rcs/research/interactive_latency.html)
-* [Jeff Dean](http://research.google.com/people/jeff/)
+* [Brendan Gregg: "Systems Performance: Enterprise and the Cloud"](https://www.safaribooksonline.com/library/view/systems-performance-enterprise/9780133390124/)

@@ -1,5 +1,3 @@
-# Latency Numbers Every Programmer Should Know
-
 Example | Duration | Description
 ------------ | -------------: | -------------
 L1 cache reference | `0.5 ns`

@@ -15,7 +15,7 @@ Order | Example | Duration | Scaled
 1<sup>st</sup> | L1 cache reference | `0.9 ns` | 3 seconds
 1<sup>st</sup> | L2 cache reference | `2.8 ns` | 9 seconds
 1<sup>st</sup> | L3 cache reference | `12.9 ns` | 43 seconds
-1<sup>st</sup> | Mutex lock / unlock | `17 ns`
+1<sup>st</sup> | Mutex lock / unlock | `17 ns` | 56 seconds
 1<sup>st</sup> | Main memory access (DRAM, from CPU) | `120 ns` | 6 minutes
 2<sup>nd</sup> | Send 1K bytes over 1 Gbps network | `8 us` | 7 hours
 2<sup>nd</sup> | SSD: I/O (flash memory) | `50-150 us` | 2-6 days

@@ -1,27 +1,42 @@
-## Scale
-Notation | Unit | Magnitude
-------------: | -------------: | -------------:
-`1 ns` | Nanosecond | <code>10<sup>-9</sup> seconds</code>
-`1 us` | Microsecond | <code>10<sup>-6</sup> seconds</code>
-`1 ms` | Millisecond | <code>10<sup>-3</sup> seconds</code>
-`1 s` | Second | <code>10<sup>0</sup> seconds</code>
+## Legend
+
+Unit | Notation | Magnitude
+------------ | :-------------: | -------------:
+Nanosecond | `1 ns` | <code>1 x 10<sup>-9</sup> seconds</code>
+Microsecond | `1 us` | <code>1 x 10<sup>-6</sup> seconds</code>
+Millisecond | `1 ms` | <code>1 x 10<sup>-3</sup> seconds</code>
+Second | `1 s` | `1 second`
+
+## Latencies
+
+### First-Order of Magnitude
 
 Example | Duration | Description
 ------------ | -------------: | -------------
-L1 cache reference | `0.5 ns`
-Branch mispredict | `5 ns`
-L2 cache reference | `7 ns` | 14x L1 cache
-Mutex lock / unlock | `25 ns`
-Main memory reference | `100 ns` | 20x L2 cache, 200x L1 cache
-Compress 1K bytes with Zippy | `3 us`
-Send 1K bytes over 1 Gbps network | `10 us`
-SSD: Read 4K randomly | `150 us` | ~ 1GB / sec SSD
-Read 1 MB sequentially from memory | `250 us`
-Round trip within same datacenter | `500 us`
-SSD: Read 1 MB sequentially | `1 ms` | ~ 1GB / sec SSD, 4X memory
-HDD: Disk seek | `10 ms` | 20x datacenter roundtrip
-HDD: Read 1 MB sequentially | `20 ms` | 20x SSD, 80x memory
-Send packet: CA / Netherlands / CA | `150 ms`
+L1 cache reference | `1 ns`
+Branch mispredict | `3 ns`
+L2 cache reference | `4 ns`
+Mutex lock / unlock | `17 ns`
+Main memory reference | `100 ns`
+
+### Second-Order of Magnitude
+
+Example | Duration | Description
+------------ | -------------: | -------------
+Compress 1KB with Zippy | `2 us`
+Read 1 MB sequentially from memory | `6 us`
+Send 1K bytes over 1 Gbps network? | `10 us`
+SSD: Read randomly | `16 us`
+SSD: Read 1 MB sequentially | `98 us`
+Round trip in same datacenter | `500 us`
+
+### Third-Order of Magnitude
+
+Example | Duration | Description
+------------ | -------------: | -------------
+HDD: Disk seek | `3 ms`
+HDD: Read 1 MB sequentially | `1 ms`
+Packet: Roundtrip - CA / Netherlands | `150 ms`
 
 ## References
 * [Latency Numbers Every Programmer Should Know By Year](https://people.eecs.berkeley.edu/~rcs/research/interactive_latency.html)

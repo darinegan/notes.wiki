@@ -9,34 +9,21 @@ Second | `1 s` | `1 second`
 
 ## Latencies
 
-### First-Order of Magnitude
-
-Example | Duration
------------- | -------------:
-L1 cache reference | `1 ns`
-Branch mispredict | `3 ns`
-L2 cache reference | `4 ns`
-Mutex lock / unlock | `17 ns`
-Main memory reference | `100 ns`
-
-### Second-Order of Magnitude
-
-Example | Duration
------------- | -------------:
-Compress 1KB with Zippy | `2 us`
-Read 1 MB sequentially from memory | `6 us`
-Send 1K bytes over 1 Gbps network | `8 us`
-SSD: Read randomly | `16 us`
-SSD: Read 1 MB sequentially | `98 us`
-Round trip in same datacenter | `500 us`
-
-### Third-Order of Magnitude
-
-Example | Duration
------------- | -------------:
-HDD: Read 1 MB sequentially | `1 ms`
-HDD: Disk seek | `3 ms`
-Packet: Roundtrip - CA / Netherlands | `150 ms`
+Order | Example | Duration | Scaled
+:------------: | ------------ | :-------------: | ------------:
+1<sup>st</sup> | 1 CPU cycle (register access) @ 3.3GHz | `0.3 ns` | 1 second
+1<sup>st</sup> | L1 cache reference | `0.9 ns` | 3 seconds
+1<sup>st</sup> | L2 cache reference | `2.8 ns` | 9 seconds
+1<sup>st</sup> | L3 cache reference | `12.9 ns` | 43 seconds
+1<sup>st</sup> | Mutex lock / unlock | `17 ns`
+1<sup>st</sup> | Main memory access (DRAM, from CPU) | `120 ns` | 6 minutes
+2<sup>nd</sup> | Send 1K bytes over 1 Gbps network | `8 us` | 7 hours
+2<sup>nd</sup> | SSD: I/O (flash memory) | `50-150 us` | 2-6 days
+3<sup>rd</sup> | HDD: I/O | `1-10 ms` | 1-12 months
+3<sup>rd</sup> | Internet: SF / NY | `40 ms` | 4 years
+3<sup>rd</sup> | Internet: SF / UK | `81 ms` | 8 years
+3<sup>rd</sup> | Internet: SF / Oz | `183 ms` | 19 years
+4<sup>th</sup> | TCP: Packet Retransmit | `1-3 s` | 105-317 years
 
 ## References
 * [Latency Numbers Every Programmer Should Know By Year](https://people.eecs.berkeley.edu/~rcs/research/interactive_latency.html)

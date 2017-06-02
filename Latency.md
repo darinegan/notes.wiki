@@ -11,8 +11,8 @@ Second | `1 s` | `1 second`
 
 ### First-Order of Magnitude
 
-Example | Duration | Description
------------- | -------------: | -------------
+Example | Duration
+------------ | -------------:
 L1 cache reference | `1 ns`
 Branch mispredict | `3 ns`
 L2 cache reference | `4 ns`
@@ -21,8 +21,8 @@ Main memory reference | `100 ns`
 
 ### Second-Order of Magnitude
 
-Example | Duration | Description
------------- | -------------: | -------------
+Example | Duration
+------------ | -------------:
 Compress 1KB with Zippy | `2 us`
 Read 1 MB sequentially from memory | `6 us`
 Send 1K bytes over 1 Gbps network? | `10 us`
@@ -32,10 +32,10 @@ Round trip in same datacenter | `500 us`
 
 ### Third-Order of Magnitude
 
-Example | Duration | Description
------------- | -------------: | -------------
-HDD: Disk seek | `3 ms`
+Example | Duration
+------------ | -------------:
 HDD: Read 1 MB sequentially | `1 ms`
+HDD: Disk seek | `3 ms`
 Packet: Roundtrip - CA / Netherlands | `150 ms`
 
 ## References

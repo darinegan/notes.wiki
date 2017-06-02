@@ -25,7 +25,7 @@ Example | Duration
 ------------ | -------------:
 Compress 1KB with Zippy | `2 us`
 Read 1 MB sequentially from memory | `6 us`
-Send 1K bytes over 1 Gbps network? | `10 us`
+Send 1K bytes over 1 Gbps network | `8 us`
 SSD: Read randomly | `16 us`
 SSD: Read 1 MB sequentially | `98 us`
 Round trip in same datacenter | `500 us`

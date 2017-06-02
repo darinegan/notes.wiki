@@ -1,3 +1,11 @@
+## Scale
+Notation | Unit | Magnitude
+------------: | -------------: | -------------:
+`1 ns` | Nanosecond | <code>10<sup>-9</sup> seconds</code>
+`1 us` | Microsecond | <code>10<sup>-6</sup> seconds</code>
+`1 ms` | Millisecond | <code>10<sup>-3</sup> seconds</code>
+`1 s` | Second | <code>10<sup>0</sup> seconds</code>
+
 Example | Duration | Description
 ------------ | -------------: | -------------
 L1 cache reference | `0.5 ns`
@@ -14,14 +22,6 @@ SSD: Read 1 MB sequentially | `1 ms` | ~ 1GB / sec SSD, 4X memory
 HDD: Disk seek | `10 ms` | 20x datacenter roundtrip
 HDD: Read 1 MB sequentially | `20 ms` | 20x SSD, 80x memory
 Send packet: CA / Netherlands / CA | `150 ms`
-
-## Legend
-Notation | Unit | Magnitude | Quantity
-------------: | -------------: | -------------: | -------------:
-`1 ns` | Nanosecond | `10^-9 seconds` | `1 ns`
-`1 us` | Microsecond | `10^-6 seconds` | `1,000 ns`
-`1 ms` | Millisecond | `10^-3 seconds` | `1,000 us`
-`1 s` | Second | `10^0 seconds` | `1,000 ms`
 
 ## References
 * [Brendan Gregg: "Systems Performance: Enterprise and the Cloud"](https://www.safaribooksonline.com/library/view/systems-performance-enterprise/9780133390124/)
